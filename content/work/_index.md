@@ -56,7 +56,7 @@ Contributions to tools I use, projects I admire, and things I've tripped over an
   Helm template context bug (`.` vs `$`) that broke `helm template`/upgrade whenever
   additional ingress hostnames were configured. 
 
-- **[hetznercloud/csi-driver](https://github.com/hetznercloud/csi-driver)** — Renamed Helm
+- **[hetznercloud/csi-driver](https://github.com/hetznercloud/csi-driver/pull/1360)** — Renamed Helm
 named templates with a `hetzner` prefix to resolve `bitnami/common` library
 collisions in umbrella charts. 
 
