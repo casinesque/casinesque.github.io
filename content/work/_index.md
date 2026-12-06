@@ -70,6 +70,8 @@ collisions in umbrella charts.
 
 - **[hybridops-tech/terraform-proxmox-sdn](https://github.com/hybridops-tech/terraform-proxmox-sdn/pull/32)** — Added Terraform `validation` blocks to catch invalid Proxmox SDN naming at plan time instead of failing late against the live API.
 
+- **[kanisterio/kanister](https://github.com/kanisterio/kanister/pull/4343)** — Priority classes were missing on Kanister operator chart.
+
 ## Professional
 
 Day-to-day I work as an SRE/Cloud/DevOps engineer, building and operating cloud
