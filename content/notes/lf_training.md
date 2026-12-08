@@ -1,6 +1,6 @@
 +++
 title = 'A treasure trove of free courses from the Linux Foundation'
-weight = 4
+weight = 1
 draft = false
 tags = ["learning","2026"]
 showtoc = false
